@@ -105,3 +105,22 @@ Developed as an academic project:
 **Pedestrian Crosswalk Safety Alert for Autonomous Vehicles**
 
 GitHub: https://github.com/janiorakzai480-bit/Pedestrian-Crosswalk-Safety-Alert
+
+
+## Video Demonstrations
+
+The following sample videos demonstrate the project:
+
+### 1. Original Road Video
+- File: `original_road_video.mp4`
+- Size: 29.57 MB
+
+[View / Download Original Road Video](https://github.com/janiorakzai480-bit/Pedestrian-Crosswalk-Safety-Alert/blob/main/sample_videos/original_road_video.mp4)
+
+### 2. AI Detection Output Video
+- File: `detection_output_video.mp4`
+- Size: 86.81 MB
+
+[View / Download AI Detection Output](https://github.com/janiorakzai480-bit/Pedestrian-Crosswalk-Safety-Alert/blob/main/sample_videos/detection_output_video.mp4)
+
+These videos demonstrate the original road scene and the YOLO-based pedestrian and crosswalk detection results.
